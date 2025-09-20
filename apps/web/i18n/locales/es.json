@@ -1,0 +1,30 @@
+{
+  "brand": {
+    "name": "Roovela",
+    "tagline": "Hogares sin fronteras."
+  },
+  "search": {
+    "placeholder": "Busca por ciudad, barrio o dirección",
+    "empty": "No hay propiedades que coincidan con tus filtros. Ajusta el precio o el área.",
+    "save": "Guardar esta búsqueda"
+  },
+  "listing": {
+    "contact": "Contactar al propietario/agente",
+    "schedule": "Solicitar visita",
+    "favorite": "Guardar vivienda",
+    "saved": "Guardado"
+  },
+  "filters": {
+    "price": "Precio",
+    "beds": "Dormitorios",
+    "baths": "Baños",
+    "propertyType": "Tipo de propiedad",
+    "tenure": "Oferta"
+  },
+  "nav": {
+    "buy": "Comprar",
+    "rent": "Alquilar",
+    "saved": "Guardados",
+    "dashboard": "Panel"
+  }
+}

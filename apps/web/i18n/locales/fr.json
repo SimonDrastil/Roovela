@@ -1,0 +1,30 @@
+{
+  "brand": {
+    "name": "Roovela",
+    "tagline": "Des foyers sans frontières."
+  },
+  "search": {
+    "placeholder": "Rechercher par ville, quartier ou adresse",
+    "empty": "Aucun bien ne correspond à vos filtres. Ajustez le prix ou la zone.",
+    "save": "Enregistrer cette recherche"
+  },
+  "listing": {
+    "contact": "Contacter le propriétaire/agent",
+    "schedule": "Demander une visite",
+    "favorite": "Ajouter aux favoris",
+    "saved": "Enregistré"
+  },
+  "filters": {
+    "price": "Prix",
+    "beds": "Chambres",
+    "baths": "Salles de bain",
+    "propertyType": "Type de bien",
+    "tenure": "Statut"
+  },
+  "nav": {
+    "buy": "Acheter",
+    "rent": "Louer",
+    "saved": "Enregistrés",
+    "dashboard": "Tableau de bord"
+  }
+}

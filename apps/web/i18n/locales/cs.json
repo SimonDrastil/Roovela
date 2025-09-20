@@ -1,0 +1,30 @@
+{
+  "brand": {
+    "name": "Roovela",
+    "tagline": "Domovy bez hranic."
+  },
+  "search": {
+    "placeholder": "Hledejte podle města, čtvrti nebo adresy",
+    "empty": "Žádné nemovitosti neodpovídají filtrům. Upravte cenu nebo oblast.",
+    "save": "Uložit toto hledání"
+  },
+  "listing": {
+    "contact": "Kontaktovat majitele/makléře",
+    "schedule": "Požádat o prohlídku",
+    "favorite": "Uložit nabídku",
+    "saved": "Uloženo"
+  },
+  "filters": {
+    "price": "Cena",
+    "beds": "Ložnice",
+    "baths": "Koupelny",
+    "propertyType": "Typ nemovitosti",
+    "tenure": "Nabídka"
+  },
+  "nav": {
+    "buy": "Koupit",
+    "rent": "Pronájem",
+    "saved": "Uloženo",
+    "dashboard": "Přehled"
+  }
+}

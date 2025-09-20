@@ -1,0 +1,30 @@
+{
+  "brand": {
+    "name": "Roovela",
+    "tagline": "Heimat ohne Grenzen."
+  },
+  "search": {
+    "placeholder": "Nach Stadt, Viertel oder Adresse suchen",
+    "empty": "Keine Immobilien entsprechen deinen Filtern. Passe Preis oder Gebiet an.",
+    "save": "Suche speichern"
+  },
+  "listing": {
+    "contact": "Anbieter kontaktieren",
+    "schedule": "Besichtigung anfragen",
+    "favorite": "Objekt merken",
+    "saved": "Gespeichert"
+  },
+  "filters": {
+    "price": "Preis",
+    "beds": "Schlafzimmer",
+    "baths": "Bäder",
+    "propertyType": "Immobilienart",
+    "tenure": "Angebot"
+  },
+  "nav": {
+    "buy": "Kaufen",
+    "rent": "Mieten",
+    "saved": "Gespeichert",
+    "dashboard": "Dashboard"
+  }
+}

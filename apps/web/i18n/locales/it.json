@@ -1,0 +1,30 @@
+{
+  "brand": {
+    "name": "Roovela",
+    "tagline": "Case senza confini."
+  },
+  "search": {
+    "placeholder": "Cerca per città, quartiere o indirizzo",
+    "empty": "Nessun immobile corrisponde ai filtri. Modifica prezzo o area.",
+    "save": "Salva questa ricerca"
+  },
+  "listing": {
+    "contact": "Contatta proprietario/agente",
+    "schedule": "Richiedi una visita",
+    "favorite": "Salva immobile",
+    "saved": "Salvato"
+  },
+  "filters": {
+    "price": "Prezzo",
+    "beds": "Camere",
+    "baths": "Bagni",
+    "propertyType": "Tipologia",
+    "tenure": "Offerta"
+  },
+  "nav": {
+    "buy": "Acquisto",
+    "rent": "Affitto",
+    "saved": "Salvati",
+    "dashboard": "Dashboard"
+  }
+}

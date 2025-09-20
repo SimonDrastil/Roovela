@@ -1,0 +1,30 @@
+{
+  "brand": {
+    "name": "Roovela",
+    "tagline": "Homes without borders."
+  },
+  "search": {
+    "placeholder": "Search by city, neighborhood, or address",
+    "empty": "No properties match your filters. Try adjusting price or area.",
+    "save": "Save this search"
+  },
+  "listing": {
+    "contact": "Contact owner/agent",
+    "schedule": "Request a viewing",
+    "favorite": "Save home",
+    "saved": "Saved"
+  },
+  "filters": {
+    "price": "Price",
+    "beds": "Bedrooms",
+    "baths": "Bathrooms",
+    "propertyType": "Property type",
+    "tenure": "Tenure"
+  },
+  "nav": {
+    "buy": "Buy",
+    "rent": "Rent",
+    "saved": "Saved",
+    "dashboard": "Dashboard"
+  }
+}
